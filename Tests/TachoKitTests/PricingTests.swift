@@ -443,19 +443,21 @@ struct PricingTests {
         }
     }
 
-    /// The models the official pages price that this machine used on 2026-11-03 resolve, with the two Grok Build ids the user priced;
-    /// what no one has priced stays without a price.
+    /// The models the official pages price that this machine used on 2026-11-03 resolve, with the two Grok Build ids the user priced
+    /// and the models added on 2026-12-16; what no one has priced, or priced with a gap, stays without a price.
     @Test func bundledTableCoversTheModelsItsSourcesPrice() throws {
         let bundled = try PriceTable.bundled()
         let priced = [
             "claude-opus-5-5", "claude-sonnet-5-5", "claude-fable-5-1", "claude-opus-5", "claude-haiku-5-5",
             "claude-opus-4-8", "claude-sonnet-5", "claude-mythos-5", "claude-mythos-5-1",
             "gpt-5.6-sol", "gpt-6.1-sol", "gpt-6-luna", "grok-4.7", "grok-4.7-build", "grok-4.7-build-fast",
+            "claude-fable-5-2", "claude-mythos-5-2", "gpt-6.3-astra", "gpt-6.2-astra", "gpt-6.2-sol", "gpt-6-cyber",
         ]
         for model in priced {
             #expect(bundled.entry(for: model)?.id == model, "\(model)")
         }
-        for model in ["codex-auto-review"] {
+        #expect(bundled.entry(for: "claude-fable-5-2")?.fast?.output == 80)
+        for model in ["codex-auto-review", "gpt-5.5-pro", "gpt-5.6-cyber"] {
             #expect(bundled.entry(for: model) == nil, "\(model)")
         }
         // The dated snapshot ids the CLIs record still resolve.

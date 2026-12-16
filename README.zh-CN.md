@@ -158,11 +158,12 @@ Anthropic 的数字只有在被刷新时才更新，比如运行 `/usage` 或 oh
 
 | 服务商 | 来源 | 读取日期 |
 |---|---|---|
-| Anthropic | https://platform.claude.com/docs/en/about-claude/pricing | 2026-11-03 |
-| OpenAI | https://platform.openai.com/docs/pricing | 2026-11-03 和 2026-11-05 |
-| xAI | https://docs.x.ai/docs/models | 2026-11-03 和 2026-11-05 |
+| Anthropic | https://platform.claude.com/docs/en/about-claude/pricing | 2026-12-16 |
+| OpenAI | https://developers.openai.com/api/docs/pricing | 2026-12-16 |
+| xAI | https://docs.grok.com/developers/models | 2026-12-16 |
 
-- **促销价。** `gpt-5.6-sol` 是促销价，日期为 2026-11-03。OpenAI 说这个价格至少到 2026 年 11 月 21 日，所以 2026-11-21 之后要重新核对。`gpt-6-astra-law` 也是促销价，至少到 2026 年 12 月 31 日。
+- **官网已不再列出的行**保留当初读取的价格和日期，这样以前的用量费用不变：`claude-3-5-haiku`、`gpt-5`、`gpt-5-mini`、`gpt-5-nano`、`o3` 和 `grok-build-0.1`（读取于 2026-11-03 或 2026-11-05，OpenAI 和 xAI 的价格页当时在 platform.openai.com 和 docs.x.ai），以及 `claude-opus-4-8`：Anthropic 已在 2026-11-30 取消它的 fast 模式。
+- **促销价。** OpenAI 对 `gpt-6-astra-law`、`gpt-6.2-astra-law`、`gpt-6-rosalind` 和医疗配置（`-healthcare` 各行）给出的是促销价，至少到 2026 年 12 月 31 日，所以 2026-12-31 之后要重新核对。
 - **没有价目就没有价格。** 这样的模型显示"无价格"，不计入总价，总价旁边会写明没算哪些模型。这包括官方没有公布价格的模型，比如 `codex-auto-review`；也包括公布的价格有缺项的模型，比如 `gpt-5.5-pro`（没有缓存输入价）和 `gpt-5.6-cyber`（没有长上下文价）。绝不拿一个模型的价格给另一个模型计价，只有两个例外：xAI 没有公布 `grok-4.7-build` 和 `grok-4.7-build-fast` 的价格，前者按项目的决定取 Grok 4.7 的价格，后者是它的两倍，和 Grok CLI 显示的一样。设置里这两行写明了这一点。
 - **一个假设。** OpenAI 或 xAI 没有列出缓存写价格时，Tacho 按该模型的输入价计算缓存写。
 - 你可以在设置里修改任意一行，或者新增一行。

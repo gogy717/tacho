@@ -158,11 +158,12 @@ Prices ship in `prices.json`, and every row names its source page and the date i
 
 | Provider | Source | Read on |
 |---|---|---|
-| Anthropic | https://platform.claude.com/docs/en/about-claude/pricing | 2026-11-03 |
-| OpenAI | https://platform.openai.com/docs/pricing | 2026-11-03 and 2026-11-05 |
-| xAI | https://docs.x.ai/docs/models | 2026-11-03 and 2026-11-05 |
+| Anthropic | https://platform.claude.com/docs/en/about-claude/pricing | 2026-12-16 |
+| OpenAI | https://developers.openai.com/api/docs/pricing | 2026-12-16 |
+| xAI | https://docs.grok.com/developers/models | 2026-12-16 |
 
-- **Promotional prices.** `gpt-5.6-sol` carries a promotional price dated 2026-11-03. OpenAI says it is available at least through November 21, 2026, so re-read it after 2026-11-21. `gpt-6-astra-law` is also promotional, at least through December 31, 2026.
+- **Rows the pages no longer list** keep the price and day they were read, so earlier use keeps its cost: `claude-3-5-haiku`, `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `o3` and `grok-build-0.1` (read on 2026-11-03 or 2026-11-05, OpenAI's and xAI's then at platform.openai.com and docs.x.ai), and `claude-opus-4-8`, whose fast mode Anthropic removed on 2026-11-30.
+- **Promotional prices.** OpenAI prices `gpt-6-astra-law`, `gpt-6.2-astra-law`, `gpt-6-rosalind` and the healthcare configurations (the `-healthcare` rows) as a promotion available at least through December 31, 2026, so re-read them after 2026-12-31.
 - **A model with no row has no price.** It shows "no price", stays out of the total, and the total says which models it left out. That covers models whose provider publishes no price, such as `codex-auto-review`, and models whose published price has a gap, such as `gpt-5.5-pro` (no cached-input rate) and `gpt-5.6-cyber` (no long-context rate). One model's price is never used for another, with two exceptions: xAI publishes no price for `grok-4.7-build` or `grok-4.7-build-fast`, so the first is priced as Grok 4.7 by the project's decision, and the second at twice that, as the Grok CLI shows. Their rows in Settings say so.
 - **One assumption.** Where OpenAI or xAI list no cache-write rate, Tacho charges a cache write at the model's input rate.
 - You can change any row, or add one, in Settings.

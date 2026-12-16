@@ -1,3 +1,14 @@
+## Unreleased
+
+### Prices
+
+- Every row still on its provider's page was re-read on 2026-12-16. OpenAI's page has moved to https://developers.openai.com/api/docs/pricing and xAI's to https://docs.grok.com/developers/models, and those rows name the new pages.
+- New rows: `claude-fable-5-2` and `claude-mythos-5-2` ($8 / $40, cache reads $0.20, fast mode $16 / $80), `gpt-6.3-astra`, `gpt-6.2-astra`, `gpt-6.2-sol`, `gpt-6-cyber`, `gpt-6.2-astra-law`, and OpenAI's seven healthcare configurations.
+- `gpt-5.6-sol`'s promotional price has ended: it is $5 / $30 (was $4 / $20), and $10 / $45 above 272K prompt tokens.
+- `gpt-6-rosalind` is now promotional at $10 / $50 (was $15 / $75), and `gpt-6-astra-law` gains a long-context price ($20 / $75 above 272K prompt tokens). Both, `gpt-6.2-astra-law` and the healthcare configurations are promotional at least through December 31, 2026, so re-read them after 2026-12-31.
+- Rows the pages no longer list keep their price and date, so earlier use keeps its cost: `claude-3-5-haiku`, `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `o3`, `grok-build-0.1`, and `claude-opus-4-8`, whose fast mode Anthropic removed on 2026-11-30.
+- Still no price, for a gap in the published one: `gpt-5.5-pro`, `gpt-5.4-pro` and `gpt-5.2-pro` (no cached-input rate), and `gpt-5.6-cyber`, `gpt-5.5-cyber-preview`, `gpt-rosalind-research` and `gpt-rosalind-discovery` (no long-context rate).
+
 ## 0.1.0
 
 The first release.
